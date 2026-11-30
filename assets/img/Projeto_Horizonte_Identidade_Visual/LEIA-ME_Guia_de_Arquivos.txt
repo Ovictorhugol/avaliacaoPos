@@ -1,0 +1,29 @@
+PROJETO HORIZONTE — PACOTE OFICIAL DE IDENTIDADE VISUAL (v2.0)
+======================================================================
+
+Estrutura de Pastas:
+
+1. 01_Assinatura_Principal_SVG/
+   - Arquivos vetoriais puros (100% editáveis e escaláveis sem perda de qualidade).
+   - Inclui a área de respiro mínima (1X = altura da roda) e recorte vazado (transparente) nas rodas e no para-brisa.
+   - Variações: v1 Petróleo (#267483), v2 Terracota (#B8513D), v3 Azul Engenharia (#3C62CD), v4 Grafite Industrial (#2B3338) e v5 Monocromática Clara (#F8F6F1).
+
+2. 01_Assinatura_Principal_PNG/
+   - Versões em alta resolução (2400px e 1000px de largura) com fundo transparente e área de respiro 1X.
+
+3. 02_Simbolo_Icones_SVG/ e 02_Simbolo_Icones_PNG/
+   - Símbolo reduzido da van dividida para aplicações abaixo de 120px, avatares e plaquetas de chassi.
+   - PNGs transparentes em 1200px (original) e formatos quadrados (512x512, 256x256, 128x128).
+
+4. 02_Favicons_Web/
+   - favicon.ico (multi-resolução: 16x16, 32x32, 48x48, 64x64) transparente e versão card Off-White (#F8F6F1).
+   - Ícones PNG para navegadores, Apple Touch Icon (180x180) e Android Chrome (512x512).
+
+5. 03_Site_e_Aplicacoes_Web/
+   - Assinatura horizontal otimizada (margem reduzida) em SVG e PNG (600px e 300px) para cabeçalhos (navbar) e rodapés escuros.
+
+6. 04_Redes_Sociais_Avatares/
+   - Imagens de perfil 1080x1080px ajustadas para enquadramento circular (Instagram, WhatsApp Business, YouTube, LinkedIn, Facebook).
+
+7. 04_Redes_Sociais_Capas_Banners/
+   - OpenGraph / WhatsApp Link Preview (1200x630), Capa LinkedIn (1128x191), Capa X/Twitter (1500x500), Capa Facebook (820x312) e Banner YouTube (2560x1440).

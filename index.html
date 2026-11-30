@@ -4,22 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Meu trabalho</title>
+    <link rel="stylesheet" href="assets/css/reset.css" />
     <link
       rel="stylesheet"
       href="assets/vendor/bootstrap/css/bootstrap.min.css"
     />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/fonts.css?v=3" />
+    <link rel="stylesheet" href="assets/css/style.css?v=6" />
     <script
       src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"
       defer
     ></script>
     <script src="assets/js/script.js" defer></script>
   </head>
-  <body>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <body class="container body-content">
+    <nav class="navbar navbar-expand-lg">
       <div class="container-fluid">
-        <a class="navbar-brand" href="#">Navbar</a>
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="./assets/img/Projeto_Horizonte_Identidade_Visual/03_Site_e_Aplicacoes_Web/Navbar_Logo_v1_Petroleo.svg"
+            alt="Logo"
+            class="d-inline-block align-text-top"
+            href="index.html"
+        /></a>
         <button
           class="navbar-toggler"
           type="button"
@@ -33,18 +40,103 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
           <div class="navbar-nav">
-            <a class="nav-link active" aria-current="page" href="index.html"
-              >Home</a
-            >
-            <a class="nav-link" href="#">Historia</a>
+            <a class="nav-link" href="#">Modelos & Plantas</a>
             <a class="nav-link" href="contact.html">Contato</a>
           </div>
         </div>
       </div>
     </nav>
     <div class="container main-container">
-      <h1>Bem-vindo à minha página</h1>
-      <p>Esta é uma simples página HTML com Bootstrap.</p>
+      <div class="main-container-text">
+        <h1>
+          Do projeto de MotorHomes<br />
+          <span>a estrada sem limites.</span>
+        </h1>
+        <p>
+          Customização de motorhomes, sistemas off-grid e marcenaria leve de
+          alta resistência
+        </p>
+        <button>Ver projetos</button>
+      </div>
+      <img
+        src="./assets/img/planta.svg"
+        class="main-container-image"
+        alt="Imagem de um motorhome"
+      />
+    </div>
+    <div class="container sell-container">
+      <div class="card card-content">
+        <div class="row card-image-text">
+          <div class="card-image">
+            <img
+              src="./assets/img/ducato.jpg"
+              class="img-fluid rounded-start w-100"
+              alt="..."
+            />
+          </div>
+          <div class="">
+            <div class="card-body">
+              <p class="card-subtitle small text-info-emphasis mb-1">
+                FIAT DUCATO / BOXER • 2 PESSOAS
+              </p>
+              <h5 class="card-title">Horizonte Nomad 5.4</h5>
+              <p class="card-text">
+                Ideal para casais nômades digitais. Cama transversal, banheiro
+                completo e escritório retrátil.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button class="card-button">Ver projeto</button>
+      </div>
+      <div class="card card-content">
+        <div class="row card-image-text">
+          <div class="card-image">
+            <img
+              src="./assets/img/sprinter.jpg"
+              class="img-fluid rounded-start w-100"
+              alt="..."
+            />
+          </div>
+          <div class="">
+            <div class="card-body">
+              <p class="card-subtitle small text-info-emphasis mb-1">
+                MERCEDES SPRINTER 417 • 3 A 4 PESSOAS
+              </p>
+              <h5 class="card-title">Horizonte Expedition 7.0</h5>
+              <p class="card-text">
+                Autonomia estendida para longas expedições pela América do Sul
+                com garagem para bikes/equipamentos.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button class="card-button">Ver projeto</button>
+      </div>
+      <div class="card card-content">
+        <div class="row card-image-text">
+          <div class="card-image">
+            <img
+              src="./assets/img/atlas.jpg"
+              class="img-fluid rounded-start w-100"
+              alt="..."
+            />
+          </div>
+          <div class="">
+            <div class="card-body">
+              <p class="card-subtitle small text-info-emphasis mb-1">
+                IVECO DAILY 4X4 • OFF-ROAD EXTREMO
+              </p>
+              <h5 class="card-title">Horizonte Atlas 4x4</h5>
+              <p class="card-text">
+                Baú estrutural em alumínio aeronáutico e isolamento térmico para
+                temperaturas negativas.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button class="card-button">Ver projeto</button>
+      </div>
     </div>
     <div class="container carousel-container">
       <div id="carouselControls" class="carousel slide" data-bs-ride="carousel">
@@ -91,5 +183,33 @@
         </button>
       </div>
     </div>
+    <footer class="container footer-container">
+      <p class="footer-subtitle">04 // INICIE SUA JORNADA</p>
+      <h2>Pronto para tirar seu projeto do papel?</h2>
+      <p class="footer-description">
+        Agende uma reunião técnica com nossos engenheiros ou visite nossa
+        oficina.
+      </p>
+      <form class="footer-form" action="contact.html" method="get">
+        <input
+          type="text"
+          name="name"
+          placeholder="Seu nome completo"
+          aria-label="Seu nome completo"
+          autocomplete="name"
+          required
+        />
+        <input
+          type="tel"
+          name="whatsapp"
+          placeholder="WhatsApp com DDD"
+          aria-label="WhatsApp com DDD"
+          autocomplete="tel"
+          required
+        />
+        <button class="btn" type="submit">Agendar Consultoria</button>
+      </form>
+      <p class="footer-brand">PROJETO HORIZONTE</p>
+    </footer>
   </body>
 </html>
